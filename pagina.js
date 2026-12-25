@@ -23,9 +23,9 @@ rpc('latest_release').then((m) => {
 
 rpc('release_history').then((list) => {
   $('lista').replaceChildren(...list.map((r) => {
-    const date = el('time', new Date(r.date).toLocaleDateString('es', { day: 'numeric', month: 'long', year: 'numeric' }));
+    const date = el('time', new Date(r.date).toLocaleDateString(LANG, { day: 'numeric', month: 'long', year: 'numeric' }));
     date.dateTime = r.date;
-    const row = el('article', '', el('div', '', el('h3', r.version), date), el('p', r.notes));
+    const row = el('article', '', el('div', '', el('h3', r.version), date), el('p', (r.notes_i18n && r.notes_i18n[LANG]) || r.notes));
     row.className = 'rel';
     return row;
   }));
