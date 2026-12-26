@@ -63,6 +63,7 @@ En Windows, desde Configuración, Aplicaciones, SVEQZZ. En Android, como cualqui
 Creado por|Created by|Criado por
 El programa de Windows usa Node.js y FFmpeg.|The Windows program uses Node.js and FFmpeg.|O programa para Windows usa Node.js e FFmpeg.
 Clip nuevo guardado|New clip saved|Clipe novo salvo
+Privacidad|Privacy|Privacidade
 `.split('\n').slice(1, -1).map((l) => l.split('|'));
 
 const EXACT = new Map();
