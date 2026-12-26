@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>NVDSVEQZZ: tus clips de NVIDIA en el celular</title>
-<meta name="description" content="Guardas un clip con NVIDIA y aparece solo en tu celular, con la misma calidad. Gratis, para Windows y Android.">
-<meta name="theme-color" content="#0c0f0d">
-<meta property="og:title" content="NVDSVEQZZ: tus clips de NVIDIA en el celular">
+<title>SVEQZZ: graba tus clips y tenlos en el celular</title>
+<meta name="description" content="Graba tus mejores jugadas con una tecla y tenlas al momento en tu celular. Gratis, para Windows y Android.">
+<meta name="theme-color" content="#0b0c0f">
+<meta property="og:title" content="SVEQZZ: graba tus clips y tenlos en el celular">
 <meta property="og:description" content="Guardas un clip en la PC y aparece solo en tu celular. Gratis, para Windows y Android.">
 <meta property="og:image" content="https://sveqzz.github.io/nvdsveqzz-app/icon-192.png">
 <link rel="icon" href="icon-192.png">
@@ -14,20 +14,20 @@
 </head>
 <body>
 <header class="bar">
-  <a class="brand" href="#inicio"><img src="logo.svg" alt="" width="34" height="34"><span>NVD<b>SVEQZZ</b></span></a>
+  <a class="brand" href="#inicio"><img src="logo.svg" alt="" width="34" height="34"><span><b>SVEQZZ</b></span></a>
   <nav><a href="#pasos">Cómo se usa</a><a href="#novedades">Novedades</a><a href="#preguntas">Preguntas</a><select id="lang" aria-label="Idioma"><option value="es">Español</option><option value="en">English</option><option value="pt">Português</option></select></nav>
 </header>
 
 <main id="inicio">
   <section class="hero">
     <div>
-      <h1>Guardas el clip en la PC. Ya está en tu celular.</h1>
-      <p class="lead">NVDSVEQZZ pasa solo a tu galería cada clip que grabas con NVIDIA, con la misma calidad. Después lo editas o se lo mandas a tus amigos.</p>
+      <h1>Pulsa una tecla. Tu jugada ya está en el celular.</h1>
+      <p class="lead">SVEQZZ graba siempre los últimos segundos de tu juego. Cuando pase algo bueno, guárdalo con F8: suena, se guarda y llega solo a la galería de tu celular.</p>
       <div class="buttons" id="botones">
-        <a class="btn" id="win" href="https://bvxuxhicbwpnvhoosbrj.supabase.co/storage/v1/object/public/app/NVDSVEQZZ-Instalador-1.1.exe">Descargar para Windows<small>Windows 10 y 11</small></a>
-        <a class="btn" id="apk" href="https://bvxuxhicbwpnvhoosbrj.supabase.co/storage/v1/object/public/app/nvdsveqzz-0.5.1.apk">Descargar para Android<small>Android 10 o más nuevo</small></a>
+        <a class="btn" id="win" href="https://bvxuxhicbwpnvhoosbrj.supabase.co/storage/v1/object/public/app/SVEQZZ-Instalador-1.2.exe">Descargar para Windows<small>Windows 10 y 11</small></a>
+        <a class="btn" id="apk" href="https://bvxuxhicbwpnvhoosbrj.supabase.co/storage/v1/object/public/app/nvdsveqzz-0.6.0.apk">Descargar para Android<small>Android 10 o más nuevo</small></a>
       </div>
-      <p class="small">Gratis. Versión <span id="version">0.5.1</span>. Instala los dos: uno en la PC y otro en el celular.</p>
+      <p class="small">Gratis. Versión <span id="version">0.6.0</span>. Instala los dos: uno en la PC y otro en el celular.</p>
     </div>
     <div class="scene" aria-hidden="true">
       <div class="pc"><i class="shot a"></i><i class="shot b"></i><i class="shot c"></i><i class="shot d"></i></div>
@@ -36,9 +36,9 @@
   </section>
 
   <section class="facts">
-    <div><h2>Llega con la app cerrada</h2><p>Sigues jugando y el clip baja por tu WiFi a la galería. No tienes que buscar archivos ni conectar cables.</p></div>
-    <div><h2>Tú eliges la calidad</h2><p>El original, idéntico al de la PC, o una copia en 1080p o 720p que pesa mucho menos.</p></div>
-    <div><h2>También los viejos</h2><p>Encuentra los clips de NVIDIA que moviste a otro disco. Nunca cambia ni borra los originales.</p></div>
+    <div><h2>Clips de 15 segundos a 5 minutos</h2><p>O graba la partida entera con F9. Con el sonido del juego y, si quieres, tu micrófono.</p></div>
+    <div><h2>Hasta la resolución de tu pantalla, a 120 fps</h2><p>Graba dentro de la tarjeta gráfica y guarda los últimos segundos en memoria, para que el juego casi no lo note.</p></div>
+    <div><h2>También los viejos</h2><p>Encuentra los clips que grabaste con otros programas, aunque estén en otro disco. Nunca cambia ni borra los originales.</p></div>
     <div><h2>Amigos y chat</h2><p>Agrega a tus amigos por su nombre, mira sus perfiles y mándales varios clips a la vez. Solo te escribe quien tú aceptes.</p></div>
   </section>
 
@@ -59,18 +59,18 @@
 
   <section id="preguntas">
     <h2>Preguntas</h2>
-    <details><summary>¿Necesito mi cuenta de NVIDIA?</summary><p>No. La app lee los clips que ya están guardados en tu PC. Nunca le des tu contraseña de NVIDIA a ninguna app.</p></details>
+    <details><summary>¿Funciona con mi tarjeta gráfica?</summary><p>Está probada con una NVIDIA RTX. También está preparada para AMD e Intel, pero ahí todavía no la hemos probado.</p></details>
     <details><summary>¿Mis clips se suben a internet?</summary><p>No, van directo de tu PC a tu celular por el WiFi. Solo se sube el clip que decides mandarle a un amigo. Se guarda 3 días, y quien administra el servidor podría verlo, igual que los mensajes del chat.</p></details>
     <details><summary>¿Funciona fuera de casa?</summary><p>El chat sí. Los clips de tu PC bajan cuando el celular vuelve a tu WiFi y la PC está encendida.</p></details>
     <details><summary>¿Y en iPhone?</summary><p>Todavía no hay app. En tu WiFi puedes abrir en Safari la dirección que sale en la PC y descargar los clips desde ahí.</p></details>
     <details><summary>¿Solo sirve para celular si tengo PC?</summary><p>Sin PC puedes chatear y recibir los clips que te manden.</p></details>
-    <details><summary>¿Cómo la quito?</summary><p>En Windows, desde Configuración, Aplicaciones, NVDSVEQZZ. En Android, como cualquier otra app. Tus clips se quedan donde están.</p></details>
+    <details><summary>¿Cómo la quito?</summary><p>En Windows, desde Configuración, Aplicaciones, SVEQZZ. En Android, como cualquier otra app. Tus clips se quedan donde están.</p></details>
   </section>
 </main>
 
 <footer>
   <p>Creado por <b>Sveqzz</b></p>
-  <p class="small">App independiente, sin relación oficial con NVIDIA. NVIDIA y ShadowPlay son marcas de NVIDIA Corporation. El programa de Windows usa Node.js y FFmpeg.</p>
+  <p class="small">El programa de Windows usa Node.js y FFmpeg.</p>
 </footer>
 <script src="idiomas.js"></script>
 <script src="pagina.js"></script>
